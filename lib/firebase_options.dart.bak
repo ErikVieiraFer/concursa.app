@@ -1,0 +1,23 @@
+// ⚠️  ESTE ARQUIVO É GERADO AUTOMATICAMENTE PELO FlutterFire CLI
+// 
+// Execute no terminal (dentro da pasta do projeto):
+//   dart pub global activate flutterfire_cli
+//   flutterfire configure --project=proper-app-a2b90
+//
+// O arquivo real será criado com as configurações específicas
+// para Android, iOS e Web. NUNCA commite este arquivo no git.
+//
+// O stub abaixo é só para o projeto compilar antes do configure.
+
+import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
+import 'package:flutter/foundation.dart'
+    show defaultTargetPlatform, kIsWeb, TargetPlatform;
+
+class DefaultFirebaseOptions {
+  static FirebaseOptions get currentPlatform {
+    throw UnsupportedError(
+      'Execute: flutterfire configure --project=proper-app-a2b90\n'
+      'para gerar o firebase_options.dart real.',
+    );
+  }
+}
